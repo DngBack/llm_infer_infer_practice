@@ -1,0 +1,6 @@
+vllm==0.15.0
+httpx
+transformers
+huggingface_hub[cli]
+# Ussing for read gpu memory
+nvidia-ml-py
